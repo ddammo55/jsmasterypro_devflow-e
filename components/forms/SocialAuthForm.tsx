@@ -1,5 +1,5 @@
 "use client";
-
+// 깃허브로그인, 구글로그인구현
 import Image from "next/image";
 import { signIn } from "next-auth/react";
 import React from "react";
